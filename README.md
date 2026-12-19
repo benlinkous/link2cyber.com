@@ -7,5 +7,5 @@ Plain static HTML served by GitHub Pages (no build step; `.nojekyll` turns off J
 - `index.html`: home page
 - `projects.html`: all 100 projects, filterable by phase (`?phase=1` to `?phase=5`)
 - `toolkit.html`: IT toolkit
-- `curriculum.html`: curriculum page
+- `curriculum.html`: redirect to projects.html (the old 80-day curriculum was retired)
 - `CNAME`: custom domain for GitHub Pages
