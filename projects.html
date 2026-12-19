@@ -244,7 +244,7 @@
 const PROJECTS = [
   // PHASE 1 — FOUNDATIONS
   {n:1,phase:1,title:"System Orientation",cert:"ITF+ 1.1",level:"Foundational",hours:2,
-   tasks:["Download and install LinksOS or a Debian-based VM using VirtualBox or VMware","Run `neofetch` and `inxi -Fxz` — document your system profile in Obsidian","Set up your GitHub repo: `link2cyber-portfolio` — this holds all 100 project deliverables","Create your folder structure: `/projects/01-system-orientation/`","Watch Professor Messer: ITF+ 1.1 — Intro to IT","Write a one-page system orientation report in Markdown and commit to GitHub"],
+   tasks:["Download and install a Debian VM using VirtualBox or VMware","Run `neofetch` and `inxi -Fxz` — document your system profile in Obsidian","Set up your GitHub repo: `link2cyber-portfolio` — this holds all 100 project deliverables","Create your folder structure: `/projects/01-system-orientation/`","Watch Professor Messer: ITF+ 1.1 — Intro to IT","Write a one-page system orientation report in Markdown and commit to GitHub"],
    deliverable:"system-report.md committed to GitHub",
    thm:[{name:"Intro to Cybersecurity",url:"https://tryhackme.com/room/introtooffensivesecurity"}],
    messer:"ITF+ Section 1 — Introduction to IT",dion:"ITF+ practice questions"},
@@ -304,7 +304,7 @@ const PROJECTS = [
    messer:"A+ 220-1201 — Network Troubleshooting",dion:"A+ 220-1201 network troubleshooting practice questions"},
 
   {n:11,phase:1,title:"Remote Access and SSH",cert:"A+ 220-1202 1.6 / Linux+ XK0-006 2.2",level:"Foundational",hours:3,
-   tasks:["Watch Professor Messer: A+ 220-1202 — Remote Access Technologies","Generate an SSH key pair using `ssh-keygen` — document the process","TryHackMe: SSH room — complete and screenshot results","Configure SSH on your LinksOS VM: disable root login, change default port, enable key-only auth","Connect from host to VM using SSH key authentication — screenshot the session","Jason Dion: attempt 10 A+ 220-1202 remote access practice questions"],
+   tasks:["Watch Professor Messer: A+ 220-1202 — Remote Access Technologies","Generate an SSH key pair using `ssh-keygen` — document the process","TryHackMe: SSH room — complete and screenshot results","Configure SSH on your Debian VM: disable root login, change default port, enable key-only auth","Connect from host to VM using SSH key authentication — screenshot the session","Jason Dion: attempt 10 A+ 220-1202 remote access practice questions"],
    deliverable:"ssh-hardening-lab.md with config changes and screenshots committed to GitHub",
    thm:[{name:"Protocols and Servers",url:"https://tryhackme.com/room/protocolsandservers"}],
    messer:"A+ 220-1202 — Remote Access Technologies",dion:"A+ 220-1202 remote access practice questions"},
@@ -346,7 +346,7 @@ const PROJECTS = [
    messer:"A+ 220-1202 — Malware",dion:"A+ 220-1202 malware practice questions"},
 
   {n:18,phase:1,title:"Account Security and MFA",cert:"A+ 220-1202 2.1 / Security+ SY0-701 2.4",level:"Foundational",hours:3,
-   tasks:["Watch Professor Messer: A+ 220-1202 — Securing Accounts","Study authentication factors: something you know, have, are, somewhere you are","TryHackMe: Intro to Defensive Security — authentication section","Enable MFA on three accounts you own — document the process for each","Configure password complexity requirements on your LinksOS VM using PAM","Jason Dion: attempt 10 A+ 220-1202 account security practice questions"],
+   tasks:["Watch Professor Messer: A+ 220-1202 — Securing Accounts","Study authentication factors: something you know, have, are, somewhere you are","TryHackMe: Intro to Defensive Security — authentication section","Enable MFA on three accounts you own — document the process for each","Configure password complexity requirements on your Debian VM using PAM","Jason Dion: attempt 10 A+ 220-1202 account security practice questions"],
    deliverable:"account-security-lab.md + PAM configuration documented and committed to GitHub",
    thm:[{name:"Intro to Defensive Security",url:"https://tryhackme.com/room/introtodefensivesecurity"}],
    messer:"A+ 220-1202 — Securing Accounts",dion:"A+ 220-1202 account security practice questions"},
@@ -389,13 +389,13 @@ const PROJECTS = [
    messer:"Security+ SY0-701 — Network Attacks",dion:"Security+ SY0-701 network attack practice questions"},
 
   {n:25,phase:2,title:"Vulnerability Scanning Basics",cert:"Security+ SY0-701 1.7",level:"Intermediate",hours:4,
-   tasks:["Watch Professor Messer: Security+ SY0-701 — Vulnerability Scanning","TryHackMe: OpenVAS — complete and screenshot results","Jason Dion: 10 Security+ SY0-701 vulnerability practice questions","Run an Nmap scan against your LinksOS VM and document findings","Document scan results, findings, and remediation notes"],
+   tasks:["Watch Professor Messer: Security+ SY0-701 — Vulnerability Scanning","TryHackMe: OpenVAS — complete and screenshot results","Jason Dion: 10 Security+ SY0-701 vulnerability practice questions","Run an Nmap scan against your Debian VM and document findings","Document scan results, findings, and remediation notes"],
    deliverable:"vuln-scan-lab.md — scan results, findings, and remediation notes",
    thm:[{name:"OpenVAS",url:"https://tryhackme.com/room/openvas"}],
    messer:"Security+ SY0-701 — Vulnerability Scanning",dion:"Security+ SY0-701 vulnerability practice questions"},
 
   {n:26,phase:2,title:"Firewall Configuration",cert:"Security+ SY0-701 2.1",level:"Intermediate",hours:4,
-   tasks:["Watch Professor Messer: Security+ SY0-701 — Firewalls","TryHackMe: Firewalls room — complete and screenshot results","Jason Dion: 10 Security+ SY0-701 firewall practice questions","Configure ufw on LinksOS: set default policies, allow SSH, HTTP, HTTPS","Test rule set with nmap from another host — document results"],
+   tasks:["Watch Professor Messer: Security+ SY0-701 — Firewalls","TryHackMe: Firewalls room — complete and screenshot results","Jason Dion: 10 Security+ SY0-701 firewall practice questions","Configure ufw on your Debian VM: set default policies, allow SSH, HTTP, HTTPS","Test rule set with nmap from another host — document results"],
    deliverable:"firewall-config-lab.md — rule sets, policies, and test results",
    thm:[{name:"Firewalls",url:"https://tryhackme.com/room/redteamfirewalls"}],
    messer:"Security+ SY0-701 — Firewalls",dion:"Security+ SY0-701 firewall practice questions"},
@@ -419,7 +419,7 @@ const PROJECTS = [
    messer:"Security+ SY0-701 — PKI and Certificates",dion:"Security+ SY0-701 PKI practice questions"},
 
   {n:30,phase:2,title:"Cryptography Fundamentals",cert:"Security+ SY0-701 2.3",level:"Intermediate",hours:4,
-   tasks:["Watch Professor Messer: Security+ SY0-701 — Cryptography","TryHackMe: Encryption — Crypto 101 — complete and screenshot results","Jason Dion: 10 Security+ SY0-701 cryptography practice questions","Document symmetric vs asymmetric encryption, hashing algorithms, and use cases","Practice file encryption with GPG on LinksOS"],
+   tasks:["Watch Professor Messer: Security+ SY0-701 — Cryptography","TryHackMe: Encryption — Crypto 101 — complete and screenshot results","Jason Dion: 10 Security+ SY0-701 cryptography practice questions","Document symmetric vs asymmetric encryption, hashing algorithms, and use cases","Practice file encryption with GPG on your Debian VM"],
    deliverable:"cryptography-reference.md — symmetric vs asymmetric, hashing, and use cases",
    thm:[{name:"Encryption — Crypto 101",url:"https://tryhackme.com/room/encryptioncrypto101"}],
    messer:"Security+ SY0-701 — Cryptography",dion:"Security+ SY0-701 cryptography practice questions"},
@@ -431,7 +431,7 @@ const PROJECTS = [
    messer:"Security+ SY0-701 — Identity and Access Management",dion:"Security+ SY0-701 IAM practice questions"},
 
   {n:32,phase:2,title:"Endpoint Hardening",cert:"Security+ SY0-701 2.2",level:"Intermediate",hours:4,
-   tasks:["Watch Professor Messer: Security+ SY0-701 — Endpoint Security","TryHackMe: Linux System Hardening — complete and screenshot results","Jason Dion: 10 Security+ SY0-701 endpoint practice questions","Apply a hardening checklist to your LinksOS VM — document each step","Verify hardening with a baseline scan before and after"],
+   tasks:["Watch Professor Messer: Security+ SY0-701 — Endpoint Security","TryHackMe: Linux System Hardening — complete and screenshot results","Jason Dion: 10 Security+ SY0-701 endpoint practice questions","Apply a hardening checklist to your Debian VM — document each step","Verify hardening with a baseline scan before and after"],
    deliverable:"endpoint-hardening-checklist.md — hardening steps applied and documented",
    thm:[{name:"Linux System Hardening",url:"https://tryhackme.com/room/linuxsystemhardening"}],
    messer:"Security+ SY0-701 — Endpoint Security",dion:"Security+ SY0-701 endpoint practice questions"},
@@ -461,7 +461,7 @@ const PROJECTS = [
    messer:"Security+ SY0-701 — Incident Response",dion:"Security+ SY0-701 incident response practice questions"},
 
   {n:37,phase:2,title:"Digital Forensics Basics",cert:"Security+ SY0-701 4.2",level:"Intermediate",hours:4,
-   tasks:["Watch Professor Messer: Security+ SY0-701 — Digital Forensics","TryHackMe: Intro to Digital Forensics — complete and screenshot results","Jason Dion: 10 Security+ SY0-701 forensics practice questions","Document evidence handling, chain of custody, and order of volatility","Practice basic file recovery and hash verification on LinksOS"],
+   tasks:["Watch Professor Messer: Security+ SY0-701 — Digital Forensics","TryHackMe: Intro to Digital Forensics — complete and screenshot results","Jason Dion: 10 Security+ SY0-701 forensics practice questions","Document evidence handling, chain of custody, and order of volatility","Practice basic file recovery and hash verification on your Debian VM"],
    deliverable:"forensics-basics-lab.md — evidence handling, chain of custody, and tool notes",
    thm:[{name:"Intro to Digital Forensics",url:"https://tryhackme.com/room/introductoryroomdfirmodule"}],
    messer:"Security+ SY0-701 — Digital Forensics",dion:"Security+ SY0-701 forensics practice questions"},
@@ -567,7 +567,7 @@ const PROJECTS = [
    messer:"Network+ N10-009 — Wireless Networks",dion:"Network+ N10-009 wireless practice questions"},
 
   {n:55,phase:3,title:"Network Services — DNS, DHCP, NAT",cert:"Network+ N10-009 1.6",level:"Intermediate",hours:4,
-   tasks:["Watch Professor Messer: Network+ N10-009 — Network Services","TryHackMe: DNS in Detail — complete and screenshot results","Jason Dion: 10 Network+ N10-009 services practice questions","Configure DNS resolution and test with dig/nslookup on LinksOS","Document DHCP lease process, DNS record types, and NAT translation types"],
+   tasks:["Watch Professor Messer: Network+ N10-009 — Network Services","TryHackMe: DNS in Detail — complete and screenshot results","Jason Dion: 10 Network+ N10-009 services practice questions","Configure DNS resolution and test with dig/nslookup on your Debian VM","Document DHCP lease process, DNS record types, and NAT translation types"],
    deliverable:"network-services-lab.md — DNS, DHCP, and NAT configured and documented",
    thm:[{name:"DNS in Detail",url:"https://tryhackme.com/room/dnsindetail"}],
    messer:"Network+ N10-009 — Network Services",dion:"Network+ N10-009 services practice questions"},
@@ -685,7 +685,7 @@ const PROJECTS = [
    messer:"Linux+ XK0-006 — Process Management",dion:"Linux+ XK0-006 process management practice questions"},
 
   {n:75,phase:4,title:"Network Configuration and Diagnostics",cert:"Linux+ XK0-006 2.1",level:"Intermediate",hours:4,
-   tasks:["Watch Professor Messer: Linux+ XK0-006 — Network Configuration","TryHackMe: Network Services — complete and screenshot results","Jason Dion: 10 Linux+ XK0-006 networking practice questions","Configure a static IP on LinksOS using nmcli and /etc/network/interfaces","Test connectivity, trace routes, and document all diagnostic commands used"],
+   tasks:["Watch Professor Messer: Linux+ XK0-006 — Network Configuration","TryHackMe: Network Services — complete and screenshot results","Jason Dion: 10 Linux+ XK0-006 networking practice questions","Configure a static IP on your Debian VM using nmcli and /etc/network/interfaces","Test connectivity, trace routes, and document all diagnostic commands used"],
    deliverable:"network-config-lab.md — static IP, routing, and diagnostics documented",
    thm:[{name:"Network Services",url:"https://tryhackme.com/room/networkservices"}],
    messer:"Linux+ XK0-006 — Network Configuration",dion:"Linux+ XK0-006 networking practice questions"},
